@@ -21,12 +21,17 @@ This document provides guidelines to help maintain a clear and efficient workflo
 | **Release**        | `release/<version>`                  | `dev`                    | Used to prepare code for production deployment.                                |
 | **Experimental**   | `experiment/<short-description>`     | `dev` or independent     | For testing new ideas or proof-of-concept implementations.                     |
 
+
+### As we are working on a monorepo, please make sure you include `frontend` or `backend` as a part of the ancillary branch name
+
 ### Examples
-- `feature/john/add-login` - A feature branch for adding a login system. ✨
-- `fix/sara/frontend-bug` - A bug fix for a frontend issue. 🐛
-- `hotfix/security-patch` - A critical hotfix for a security vulnerability. 🔒
-- `chore/update-dependencies` - A branch for updating dependencies. 🔄
+- `feature/john/frontend-add-login` - A feature branch for adding a login system. ✨
+- `fix/sara/frontend-password-reset-form-bug` - A bug fix for a frontend issue. 🐛
+- `hotfix/takrim/backend-security-patch` - A critical hotfix for a security vulnerability. 🔒
+- `chore/pronab/frontend-update-dependencies` - A branch for updating dependencies. 🔄
 - `release/v1.0.0` - A branch for preparing the `v1.0.0` release. 📦
+
+#### Sometimes adding repo identifier (`frontend` or `backend`) may not make sense. You can omit repo identifier in such cases. Examples are - modifying github workflow, updating Dockerfile or as such.
 
 ### General Rules
 1. **Use lowercase letters** and hyphens (`-`) for readability. 📖
