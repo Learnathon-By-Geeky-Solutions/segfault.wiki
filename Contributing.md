@@ -132,8 +132,4 @@ This document provides guidelines to help maintain a clear and efficient workflo
    - Use GitHub Issues to report bugs, request features, or discuss improvements. 🐞
 
 2. **Discussions:**
-   - Use GitHub Discussions (if enabled) for broader conversations. 🗣️
-
----
-
-🌟 By following these guidelines, we can ensure a smooth development process and maintain high code quality. Thank you for contributing! 🙏
+   - [TBD]
