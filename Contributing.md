@@ -37,7 +37,7 @@ This document provides guidelines to help maintain a clear and efficient workflo
 
 ## Commit Messages
 
-📝 Follow the [[Conventional Commits](https://www.conventionalcommits.org/)](https://www.conventionalcommits.org/) specification for writing commit messages:
+📝 Follow the [Conventional Commits](https://www.conventionalcommits.org/) specification for writing commit messages:
 
 ### Format
 ```plaintext
